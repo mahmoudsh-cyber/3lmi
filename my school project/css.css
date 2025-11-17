@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background: #f7f7f7;
+}
+
+header {
+    background: #4d84fe;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+section {
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
